@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+<title>プライバシーポリシー — るすばんカメラ</title>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="./"><img src="img/icon.png" alt="">るすばんカメラ</a>
+    <nav><a href="support.html">サポート</a><a href="privacy.html">プライバシー</a></nav>
+  </header>
+  <article class="doc">
+    <h1>プライバシーポリシー</h1>
+    <p class="meta">施行日：2026 年 11 月 30 日（バージョン 1.0.0）</p>
+    <p>るすばんカメラ（以下「本アプリ」）は、使っていない iPhone・iPad を見守りカメラにして、別の iPhone・iPad から様子を見るためのアプリです。このページでは、本アプリが扱う情報について説明します。</p>
+
+    <h2>開発者が集める情報</h2>
+    <p>ありません。本アプリには開発者のサーバー・アカウント登録・アクセス解析・広告のしくみがなく、開発者があなたの映像や個人情報を受け取ることはありません。</p>
+
+    <h2>あなたの iCloud に保存するもの</h2>
+    <p>本アプリは Apple の iCloud（CloudKit の非公開データベース）を使い、同じ Apple アカウントでサインインしたあなたの端末どうしで、次の情報をやりとりします。これらはあなたの iCloud に保存され、開発者は見ることができません。iCloud での扱いは Apple のプライバシーポリシーに従います。</p>
+    <ul>
+      <li>カメラの情報：あなたが付けた名前、機種、電池の残量と充電中かどうか、設定（感度・暗視など）、最後に接続した時刻</li>
+      <li>カメラの最新の画像（数分ごとに更新される縮小した静止画）</li>
+      <li>動きの記録：検知した時刻、種類（動き・人・ペット）、その瞬間の静止画、最長約 30 秒の録画（音は入りません）</li>
+      <li>見る側からの操作（サイレン・ライト・設定の変更など）と、ライブを始めるための接続情報（ネットワークのアドレスを含みます）。使い終わると自動で消します</li>
+    </ul>
+    <p>録画と画像は、カメラの設定で選んだ日数（3〜30 日）が過ぎると自動で消えます。アプリの「記録」からいつでも消せます。すべて消すには、端末の「設定」→ 自分の名前 →「iCloud」→「アカウントのストレージを管理」→「るすばんカメラ」からデータを削除してください。</p>
+
+    <h2>ライブ映像と音声</h2>
+    <p>ライブは、カメラと見る側の端末をインターネット越しに直接つなぎ（WebRTC）、映像と音声を暗号化（DTLS-SRTP）して送ります。開発者のサーバーを通ることはなく、保存もしません。</p>
+    <p>直接つなぐ道すじを見つけるため、端末は公開の STUN サーバー（Google LLC の stun.l.google.com、Cloudflare, Inc. の stun.cloudflare.com）に問い合わせます。これらのサーバーには端末の IP アドレスが伝わりますが、映像や音声は送られません。</p>
+
+    <h2>カメラ・マイク・写真</h2>
+    <ul>
+      <li>カメラ：カメラにした端末で部屋のようすを映すために使います。</li>
+      <li>マイク：カメラにした端末では、ライブで部屋の音を届けるために使います（録画には音を入れません）。見る側では、ライブの音を聞いている間に iOS のしくみ上マイクが有効になりますが、相手に声を送るのは「押して話す」を押している間だけです。</li>
+      <li>写真：あなたが「撮影」「保存」を押したときだけ、画像や録画を写真アプリに保存します。</li>
+    </ul>
+
+    <h2>人・ペットの見分け</h2>
+    <p>映ったものが人かペットかの判断は、Apple の Vision フレームワークでカメラの端末の中だけで行います。顔の識別（誰かを特定すること）はしません。</p>
+
+    <h2>通知</h2>
+    <p>動きを検知したときの通知は、iCloud（CloudKit）から Apple のプッシュ通知サービスを通して、あなたの端末に届きます。</p>
+
+    <h2>端末の中だけに保存するもの</h2>
+    <p>この端末の役割（カメラか見る側か）と設定、見る側で取り込んだ一覧・画像・録画の写しは、お使いの端末の中に保存します。アプリを削除すると消えます。</p>
+
+    <h2>撮影するときのお願い</h2>
+    <p>本アプリは、ご自宅などあなたが管理する場所の見守りのために使ってください。ほかの人を無断で撮影・録音したり、法令に反する目的で使ったりしないでください。家族や同居の方、訪問者には、カメラがあることを伝えてください。</p>
+
+    <h2>お子さまのプライバシー</h2>
+    <p>本アプリは子ども向けではありません。お子さまの見守りに使う場合も、操作は保護者の方が行ってください。開発者は、お子さまを含め、どなたの個人情報も集めません。</p>
+
+    <h2>このポリシーの変更</h2>
+    <p>内容を変えるときは、このページを更新し、施行日を改めます。</p>
+
+    <h2>お問い合わせ</h2>
+    <p><a href="support.html">サポートページ</a>からお問い合わせください。</p>
+
+    <h2>Privacy Policy (English)</h2>
+    <p class="en">Rusuban Cam turns a spare iPhone or iPad into a home camera that you watch from your other devices. The developer runs no servers, has no accounts, analytics or ads, and never receives your video or personal data. Camera names and status (model, battery, settings, last seen), periodic thumbnails, motion events (time, type, snapshot and a silent clip of up to about 30 seconds), remote commands and live connection requests are stored in your own private iCloud database (CloudKit) and shared only among devices signed in to the same Apple Account; the developer cannot access them. Clips are deleted automatically after the retention period you choose (3–30 days) and can be deleted at any time in the app or in iCloud storage settings. Live video and audio go directly between your devices over encrypted WebRTC (DTLS-SRTP) and are never stored; public STUN servers operated by Google and Cloudflare see only IP addresses to help establish the connection. The camera is used to film the room; the microphone sends room audio during live view (recordings have no audio) and, on the viewing device, your voice only while you hold "Push to talk". Person and pet detection runs on the camera device with Apple's Vision framework and never identifies individuals. Photos are saved only when you tap Save. Please use the app only for places you are responsible for and do not record others without consent. Effective November 30, 2026.</p>
+  </article>
+  <footer>© 2026 るすばんカメラ（Rusuban Cam）</footer>
+</div>
+</body>
+</html>
