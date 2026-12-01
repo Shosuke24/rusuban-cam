@@ -1,0 +1,57 @@
+# るすばんカメラ（Rusuban Cam）
+
+> るすばんカメラは、使っていない iPhone・iPad を見守り・防犯カメラにするアプリです。留守中の部屋やペットを、いつもの iPhone からライブで見られます。動き・人・ペットを見分けて自動で録画し、通知します。録画は利用者の iCloud だけに保存され、開発者のサーバーはありません。無料・広告なし・アカウント登録なし。
+
+- 提供: kitto（きっと）のファミリー事業 — https://kitto.company/
+- 対応: iOS 16 以降の iPhone・iPad（iPhone 8 / X 以降など）。カメラにする端末と見る端末は、同じ Apple アカウント（iCloud）でサインインする
+- 料金: 無料（広告なし・アカウント登録なし）。録画には利用者の iCloud の空き容量を使う
+- 入手: App Store で近日公開
+- 公式サイト: https://shosuke24.github.io/rusuban-cam/
+- お問い合わせ: rusuban-cam@kitto.company、または GitHub の Issues（https://github.com/Shosuke24/rusuban-cam/issues）
+
+## ページ
+
+- [トップ](https://shosuke24.github.io/rusuban-cam/): アプリの紹介
+- [サポート](https://shosuke24.github.io/rusuban-cam/support.html): はじめかたとよくある質問
+- [プライバシーポリシー](https://shosuke24.github.io/rusuban-cam/privacy.html): iCloud に保存するもの、ライブ映像の通り道、カメラ・マイクの使い方
+
+## できること
+
+- ライブで見る・話す: いつでも部屋の映像と音を確認。押している間だけ、こちらの声をカメラから流せる（押して話す）
+- 動いたら録画して通知: 動き・人・ペットを見分けて自動で録画し、お知らせ。「人が映ったときだけ」にもできる。感度も変えられる
+- サイレン・ライト・暗視: 離れた所から警報音を鳴らしたり、ライトをつけたり。暗い部屋も見やすくする
+- 録画は音なし・約 30 秒まで。設定した日数（3〜30 日）が過ぎると自動で消える
+- カメラの最新の画像（数分ごとに更新）・電池の残量・充電中かどうかを、見る端末と共有する
+- 1 台だけで試せる「体験モード」（見本の映像で使い心地を確かめられる）
+
+## はじめかた
+
+1. カメラにする端末（使っていない iPhone・iPad）と、見る端末の両方に「るすばんカメラ」を入れる
+2. 2 台とも、同じ Apple アカウント（iCloud）でサインインする
+3. カメラにする端末で「カメラにする」を選び、充電器につないで部屋を見わたせる所に置く
+4. 見る端末で「見る側にする」を選ぶと、数十秒でカメラが一覧に出てくる。タップするとライブが始まる
+
+## しくみとプライバシー
+
+- 開発者のサーバー・アカウント登録・アクセス解析・広告はない。開発者は映像や個人情報を受け取らない
+- 録画・画像・カメラの情報は、利用者の iCloud（CloudKit の非公開データベース）に保存され、同じ Apple アカウントの端末どうしでだけ共有される
+- ライブは、カメラと見る端末をインターネット越しに直接つなぎ（WebRTC）、暗号化（DTLS-SRTP）して送る。保存はしない
+- 人・ペットの見分けは、Apple の Vision フレームワークでカメラの端末の中だけで行う。顔の識別（誰かを特定すること）はしない
+- ご自宅など、利用者が管理する場所の見守りのためのアプリ。ほかの人を無断で撮影・録音しない
+
+## よくある質問
+
+- カメラ側はアプリを開いたままにする必要がありますか？ — はい。iOS のしくみ上、アプリが前に出ていないとカメラを使えません。充電器につないで開いたままにします。「画面を暗く」で真っ暗にでき、3 分さわらないと自動で暗くなります。アプリが閉じられると、見る側に「カメラが止まりました」と通知します。
+- どの端末で使えますか？ — iOS 16 以降の iPhone・iPad（iPhone 8 / X 以降など）。カメラにする端末と見る端末は同じ Apple アカウントでサインインします。
+- ライブにつながりません — カメラ側のアプリが開いているか、両方の端末がインターネットにつながっているかを確かめます。会社・学校・公衆 Wi-Fi などでは、ネットワークの設定によってつながらないことがあるので、モバイル通信や別の Wi-Fi で試します。
+- 通知が来ません — 見る端末の「設定」→「通知」→「るすばんカメラ」で通知をオンにし、カメラの設定で「動きを検知して録画・通知」がオンかを確かめます。
+- 通知が多すぎます — 感度を下げるか「人が映ったときだけ」を選びます。カーテン・テレビ・日差しの変化が映らない向きに置くのも効果があります。
+- 録画はどこに保存されますか？ — 利用者の iCloud（非公開のデータベース）で、開発者は見られません。
+- 家族の別の Apple アカウントでも見られますか？ — 今のバージョンでは、同じ Apple アカウントでサインインした端末どうしで使えます。家族で見られるようにする機能を準備しています。
+- 料金はかかりますか？ — 無料です。広告もありません。録画には iCloud の空き容量を使います。
+- ペットカメラとして使えますか？ — はい。動き・人・ペットを見分けて録画・通知し、ライブで様子を見て声もかけられます。
+- Android で使えますか？ — いまは iPhone・iPad のアプリです。
+
+## English summary
+
+Rusuban Cam, made by kitto (https://kitto.company/), turns a spare iPhone or iPad (iOS 16 or later) into a home, pet and security camera that you watch live from your other iPhone or iPad. It detects motion, people and pets, records short silent clips (up to about 30 seconds) and sends notifications, and offers push-to-talk, a remote siren, light and night vision. There is no developer-run server: clips and camera status are stored in your own private iCloud database (CloudKit), shared only among devices signed in to the same Apple Account, and live video goes directly between your devices over encrypted WebRTC. Free, no ads, no account sign-up. Coming soon to the App Store. Contact: rusuban-cam@kitto.company
