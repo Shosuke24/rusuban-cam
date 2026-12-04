@@ -25,7 +25,7 @@
       "about": {
         "@id": "https://shosuke24.github.io/rusuban-cam/#app"
       },
-      "dateModified": "2026-12-01",
+      "dateModified": "2026-12-04",
       "@type": "WebPage"
     }
   ]
@@ -49,11 +49,16 @@
   </header>
   <article class="doc">
     <h1>プライバシーポリシー</h1>
-    <p class="meta">施行日：2026 年 11 月 30 日（バージョン 1.0.0）　改定日：2026 年 12 月 3 日</p>
+    <p class="meta">施行日：2026 年 12 月 4 日（バージョン 1.1.0）</p>
     <p>るすばんカメラ（以下「本アプリ」）は、使っていない iPhone・iPad を見守りカメラにして、別の iPhone・iPad から様子を見るためのアプリです。このページでは、本アプリが扱う情報について説明します。</p>
 
-    <h2>開発者が集める情報</h2>
-    <p>ありません。本アプリには開発者のサーバー・アカウント登録・アクセス解析・広告のしくみがなく、開発者があなたの映像や個人情報を受け取ることはありません。</p>
+    <h2>つなぎ方と、開発者が受け取る情報</h2>
+    <p>本アプリでは、端末どうしのつなぎ方を 3 つから選べます。どのつなぎ方でも、映像・音声・画像・録画・動きの記録が開発者のサーバーに送られることはありません。</p>
+    <ul>
+      <li>iCloud（同じ Apple アカウント）：開発者は何も受け取りません。やりとりはあなたの iCloud の中だけです（次の項目）。</li>
+      <li>アカウント（メールアドレスとパスワード）・QR コード：端末どうしを結びつけるため、「つなぎ役」のサーバーに、つなぐための情報だけを置きます（その次の項目）。</li>
+    </ul>
+    <p>本アプリにはアクセス解析のしくみはありません（このウェブサイトについては「このウェブサイトのアクセス解析」をご覧ください）。広告については「広告」の項目をご覧ください。</p>
 
     <h2>あなたの iCloud に保存するもの</h2>
     <p>本アプリは Apple の iCloud（CloudKit の非公開データベース）を使い、同じ Apple アカウントでサインインしたあなたの端末どうしで、次の情報をやりとりします。これらはあなたの iCloud に保存され、開発者は見ることができません。iCloud での扱いは Apple のプライバシーポリシーに従います。</p>
@@ -64,6 +69,21 @@
       <li>見る側からの操作（サイレン・ライト・設定の変更など）と、ライブを始めるための接続情報（ネットワークのアドレスを含みます）。使い終わると自動で消します</li>
     </ul>
     <p>録画と画像は、カメラの設定で選んだ日数（3〜30 日）が過ぎると自動で消えます。アプリの「記録」からいつでも消せます。すべて消すには、端末の「設定」→ 自分の名前 →「iCloud」→「アカウントのストレージを管理」→「るすばんカメラ」からデータを削除してください。</p>
+
+    <h2>つなぎ役のサーバーに置くもの（アカウント・QR コードのつなぎ方）</h2>
+    <p>つなぎ役のサーバーは、Convex, Inc.（米国）のクラウドサービスを使っています。置くのは次の情報だけです。</p>
+    <ul>
+      <li>アカウント：メールアドレスと、パスワードを復元できない形に変えたもの（bcrypt のハッシュ）。QR コードのつなぎ方では作りません</li>
+      <li>端末の登録：ランダムに作った端末の ID、端末のログイン用の合言葉を復元できない形に変えたもの、端末の名前と機種、役割（カメラか見る側か）、最後に接続した時刻</li>
+      <li>カメラの状態：あなたが付けた名前、電池の残量と充電中かどうか、設定（感度・暗視など）</li>
+      <li>組み合わせ：どの見る端末が、どのカメラを見られるか</li>
+      <li>通知の宛先：Apple のプッシュ通知に使う端末のトークン</li>
+      <li>見る側からの操作と、ライブや記録の受け渡しを始めるための接続情報（ネットワークのアドレスを含みます）。10 分で自動で消します</li>
+      <li>QR コードの番号（10 分で切れ、1 回だけ使えます）、ログインの試行の記録・パスワード再設定の番号（不正なログインを防ぐため。1 日で消します）</li>
+    </ul>
+    <p>アカウント・QR コードのつなぎ方では、動きの記録・画像・録画はカメラの端末の中に保存し（設定した日数で自動で消えます）、見る側の端末はカメラから直接受け取ります。サーバーには置きません。</p>
+    <p>パスワードを忘れたときの再設定の番号は、Resend, Inc.（米国）のメール送信サービスを通して、あなたのメールアドレスに送ります。</p>
+    <p>アカウントは、アプリの「設定」からパスワードを入れて削除できます。削除すると、メールアドレス・パスワードのハッシュ・ログインの記録を消します。180 日使われていない端末の登録と、その組み合わせは自動で消します。すぐに消したいときはお問い合わせください。</p>
 
     <h2>ライブ映像と音声</h2>
     <p>ライブは、カメラと見る側の端末をインターネット越しに直接つなぎ（WebRTC）、映像と音声を暗号化（DTLS-SRTP）して送ります。開発者のサーバーを通ることはなく、保存もしません。</p>
@@ -80,16 +100,20 @@
     <p>映ったものが人かペットかの判断は、Apple の Vision フレームワークでカメラの端末の中だけで行います。顔の識別（誰かを特定すること）はしません。</p>
 
     <h2>通知</h2>
-    <p>動きを検知したときの通知は、iCloud（CloudKit）から Apple のプッシュ通知サービスを通して、あなたの端末に届きます。</p>
+    <p>動きを検知したときの通知は、iCloud のつなぎ方では iCloud（CloudKit）から、アカウント・QR コードのつなぎ方ではつなぎ役のサーバーから、Apple のプッシュ通知サービスを通してあなたの端末に届きます。通知にはカメラの名前と検知の種類だけが入り、画像は入りません。</p>
+
+    <h2>広告</h2>
+    <p>本アプリは無料で使い続けられるよう、見る側の端末で、カメラのライブを開くときに広告を出すことがあります。広告は Google LLC の Google AdMob が配信します。カメラにした端末では、広告のしくみは動きません。映像・録画・画像・動きの記録を広告に使うことはありません。</p>
+    <p>広告の配信・効果の測定・不正の防止のため、Google のソフトウェアは、IP アドレスからわかるおおまかな地域、端末とアプリの情報、広告の表示とタップの記録、動作の診断情報などを Google に送ります。本アプリはトラッキングの許可（App Tracking Transparency）を求めず、広告用の識別子（IDFA）は使いません。あなたの興味にもとづく広告（パーソナライズ広告）も使いません。欧州など同意が必要な地域では、広告の前に同意を確かめ、アプリの「設定」から選び直せます。Google での情報の扱いは、<a href="https://policies.google.com/technologies/partner-sites?hl=ja">Google のパートナーのサイトやアプリでのデータの使用</a>をご覧ください。</p>
 
     <h2>端末の中だけに保存するもの</h2>
-    <p>この端末の役割（カメラか見る側か）と設定、見る側で取り込んだ一覧・画像・録画の写しは、お使いの端末の中に保存します。アプリを削除すると消えます。</p>
+    <p>この端末の役割（カメラか見る側か）とつなぎ方・設定、見る側で取り込んだ一覧・画像・録画の写しは、お使いの端末の中に保存します。つなぎ役のサーバーにログインするための合言葉は、端末のキーチェーンに保存します。アプリを削除すると消えます。</p>
 
     <h2>撮影するときのお願い</h2>
     <p>本アプリは、ご自宅などあなたが管理する場所の見守りのために使ってください。ほかの人を無断で撮影・録音したり、法令に反する目的で使ったりしないでください。家族や同居の方、訪問者には、カメラがあることを伝えてください。</p>
 
     <h2>お子さまのプライバシー</h2>
-    <p>本アプリは子ども向けではありません。お子さまの見守りに使う場合も、操作は保護者の方が行ってください。開発者は、お子さまを含め、どなたの個人情報も集めません。</p>
+    <p>本アプリは子ども向けではありません。お子さまの見守りに使う場合も、操作は保護者の方が行ってください。アカウントを作るのも保護者の方にしてください。</p>
 
     <h2>このウェブサイトのアクセス解析</h2>
     <p>このウェブサイトでは、どのページがどのくらい見られているかを知ってサイトを良くするために、Google LLC の「Google アナリティクス」を使っています。Google アナリティクスは Cookie などを使って、見たページ・どこから来たか・おおよその地域・端末やブラウザの種類などを集めます。名前やメールアドレスなど、あなたを直接特定する情報は集めません。これはウェブサイトだけのことで、本アプリの中では Google アナリティクスを使っていません。</p>
@@ -102,7 +126,7 @@
     <p><a href="mailto:rusuban-cam@kitto.company">rusuban-cam@kitto.company</a> または<a href="support.html">サポートページ</a>からお問い合わせください。</p>
 
     <h2>Privacy Policy (English)</h2>
-    <p class="en">Rusuban Cam turns a spare iPhone or iPad into a home camera that you watch from your other devices. The developer runs no servers, has no accounts, analytics or ads, and never receives your video or personal data. Camera names and status (model, battery, settings, last seen), periodic thumbnails, motion events (time, type, snapshot and a silent clip of up to about 30 seconds), remote commands and live connection requests are stored in your own private iCloud database (CloudKit) and shared only among devices signed in to the same Apple Account; the developer cannot access them. Clips are deleted automatically after the retention period you choose (3–30 days) and can be deleted at any time in the app or in iCloud storage settings. Live video and audio go directly between your devices over encrypted WebRTC (DTLS-SRTP) and are never stored; public STUN servers operated by Google and Cloudflare see only IP addresses to help establish the connection. The camera is used to film the room; the microphone sends room audio during live view (recordings have no audio) and, on the viewing device, your voice only while you hold "Push to talk". Person and pet detection runs on the camera device with Apple's Vision framework and never identifies individuals. Photos are saved only when you tap Save. Please use the app only for places you are responsible for and do not record others without consent. Effective November 30, 2026.</p>
+    <p class="en">Rusuban Cam turns a spare iPhone or iPad into a home camera that you watch from your other devices. Video, audio, snapshots, clips and motion events are never sent to the developer's servers, whichever connection you choose, and the app has no analytics. You can connect devices in three ways. With iCloud, the developer receives nothing, and the following applies. With an Account (email and password) or a QR code, a relay server run on Convex, Inc. (USA) keeps only what is needed to connect: your email address and a bcrypt hash of your password (Account only), random device IDs and hashed device tokens, device names and models, roles and last-seen times, camera names, battery and settings, which viewers may see which cameras, push notification tokens, and short-lived connection data (deleted after 10 minutes), QR codes (10 minutes, single use), sign-in attempts and password reset codes (deleted after a day). With these connections, motion events, snapshots and clips stay on the camera device and viewers receive them directly from it. Password reset codes are emailed through Resend, Inc. (USA). You can delete your account in Settings with your password; devices unused for 180 days are deleted automatically. On the viewing device only, the app may show an ad from Google AdMob (Google LLC) when you open a live view. Google's SDK sends Google approximate location from your IP address, device and app information, ad impressions and taps, and diagnostics for ad delivery, measurement and fraud prevention. The app never asks for tracking permission, never uses the IDFA and does not use personalized ads; in regions that require consent it asks first and lets you change your choice in Settings. Your video and recordings are never used for ads. Camera names and status (model, battery, settings, last seen), periodic thumbnails, motion events (time, type, snapshot and a silent clip of up to about 30 seconds), remote commands and live connection requests are stored in your own private iCloud database (CloudKit) and shared only among devices signed in to the same Apple Account; the developer cannot access them. Clips are deleted automatically after the retention period you choose (3–30 days) and can be deleted at any time in the app or in iCloud storage settings. Live video and audio go directly between your devices over encrypted WebRTC (DTLS-SRTP) and are never stored; public STUN servers operated by Google and Cloudflare see only IP addresses to help establish the connection. The camera is used to film the room; the microphone sends room audio during live view (recordings have no audio) and, on the viewing device, your voice only while you hold "Push to talk". Person and pet detection runs on the camera device with Apple's Vision framework and never identifies individuals. Photos are saved only when you tap Save. Please use the app only for places you are responsible for and do not record others without consent. Effective December 4, 2026 (version 1.1.0).</p>
     <p class="en">Website analytics: this website (not the app) uses Google Analytics to learn which pages are viewed and how visitors find them. It uses cookies to collect the pages viewed, the referring site, approximate location and device/browser type; it does not collect your name or email address. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from sites that use its services</a>, or opt out with the <a href="https://tools.google.com/dlpage/gaoptout">Google Analytics Opt-out Browser Add-on</a>. Updated December 3, 2026.</p>
   </article>
   <footer>© 2026 るすばんカメラ（Rusuban Cam）</footer>

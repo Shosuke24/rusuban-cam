@@ -1,11 +1,11 @@
 # るすばんカメラ（Rusuban Cam）
 
-> るすばんカメラは、使っていない iPhone・iPad を見守り・防犯カメラにするアプリです。留守中の部屋やペットを、いつもの iPhone からライブで見られます。動き・人・ペットを見分けて自動で録画し、通知します。録画は利用者の iCloud だけに保存され、開発者のサーバーはありません。無料・広告なし・アカウント登録なし。
+> るすばんカメラは、使っていない iPhone・iPad を見守り・防犯カメラにするアプリです。留守中の部屋やペットを、いつもの iPhone からライブで見られます。動き・人・ペットを見分けて自動で録画し、通知します。録画は利用者の iCloud かカメラの端末だけに保存され、開発者のサーバーには置きません。つなぎ方は iCloud・アカウント（メールとパスワード）・QR コードから選べます。無料（見る側でライブを開くときに広告あり）。
 
 - 提供: kitto（きっと）のファミリー事業 — https://kitto.company/
 - 対応: iOS 16 以降の iPhone・iPad（iPhone 8 / X 以降など）。カメラにする端末と見る端末は、同じ Apple アカウント（iCloud）でサインインする
-- 料金: 無料（広告なし・アカウント登録なし）。録画には利用者の iCloud の空き容量を使う
-- 入手: App Store で近日公開
+- 料金: 無料。見る側でカメラのライブを開くときに広告（Google AdMob・3 分に 1 回まで・カメラ側には出ない）。iCloud のつなぎ方では録画に利用者の iCloud の空き容量を使う
+- 入手: App Store（https://apps.apple.com/jp/app/id6840881156）
 - 公式サイト: https://shosuke24.github.io/rusuban-cam/
 - お問い合わせ: rusuban-cam@kitto.company、または GitHub の Issues（https://github.com/Shosuke24/rusuban-cam/issues）
 
@@ -33,7 +33,7 @@
 
 ## しくみとプライバシー
 
-- 開発者のサーバー・アカウント登録・アクセス解析・広告はない。開発者は映像や個人情報を受け取らない
+- 映像・録画・画像・記録は開発者のサーバーに置かない。アカウント・QR コードのつなぎ方では、つなぐための情報（メールアドレス・端末の名前など）だけをつなぎ役のサーバー（Convex）に置く。アクセス解析はない。広告は Google AdMob（パーソナライズなし・ATT なし）
 - 録画・画像・カメラの情報は、利用者の iCloud（CloudKit の非公開データベース）に保存され、同じ Apple アカウントの端末どうしでだけ共有される
 - ライブは、カメラと見る端末をインターネット越しに直接つなぎ（WebRTC）、暗号化（DTLS-SRTP）して送る。保存はしない
 - 人・ペットの見分けは、Apple の Vision フレームワークでカメラの端末の中だけで行う。顔の識別（誰かを特定すること）はしない
@@ -48,10 +48,10 @@
 - 通知が多すぎます — 感度を下げるか「人が映ったときだけ」を選びます。カーテン・テレビ・日差しの変化が映らない向きに置くのも効果があります。
 - 録画はどこに保存されますか？ — 利用者の iCloud（非公開のデータベース）で、開発者は見られません。
 - 家族の別の Apple アカウントでも見られますか？ — 今のバージョンでは、同じ Apple アカウントでサインインした端末どうしで使えます。家族で見られるようにする機能を準備しています。
-- 料金はかかりますか？ — 無料です。広告もありません。録画には iCloud の空き容量を使います。
+- 料金はかかりますか？ — 無料です。見る側の端末でカメラのライブを開くときに、広告が出ることがあります（3 分に 1 回まで・カメラ側には出ません）。iCloud のつなぎ方では、録画にあなたの iCloud の空き容量を使います。
 - ペットカメラとして使えますか？ — はい。動き・人・ペットを見分けて録画・通知し、ライブで様子を見て声もかけられます。
 - Android で使えますか？ — いまは iPhone・iPad のアプリです。
 
 ## English summary
 
-Rusuban Cam, made by kitto (https://kitto.company/), turns a spare iPhone or iPad (iOS 16 or later) into a home, pet and security camera that you watch live from your other iPhone or iPad. It detects motion, people and pets, records short silent clips (up to about 30 seconds) and sends notifications, and offers push-to-talk, a remote siren, light and night vision. There is no developer-run server: clips and camera status are stored in your own private iCloud database (CloudKit), shared only among devices signed in to the same Apple Account, and live video goes directly between your devices over encrypted WebRTC. Free, no ads, no account sign-up. Coming soon to the App Store. Contact: rusuban-cam@kitto.company
+Rusuban Cam, made by kitto (https://kitto.company/), turns a spare iPhone or iPad (iOS 16 or later) into a home, pet and security camera that you watch live from your other iPhone or iPad. It detects motion, people and pets, records short silent clips (up to about 30 seconds) and sends notifications, and offers push-to-talk, a remote siren, light and night vision. Video and recordings never reach the developer: with the iCloud connection, clips and camera status are stored in your own private iCloud database (CloudKit); with the Account (email and password) or QR code connections, clips stay on the camera device and a relay server (Convex) keeps only what is needed to connect. Live video goes directly between your devices over encrypted WebRTC. Free; the viewing device may show a Google AdMob ad (non-personalized, at most once every 3 minutes) when you open a live view. Available on the App Store: https://apps.apple.com/jp/app/id6840881156 . Contact: rusuban-cam@kitto.company
