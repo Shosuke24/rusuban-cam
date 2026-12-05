@@ -6,6 +6,14 @@
 <link rel="icon" href="favicon.png">
 <link rel="stylesheet" href="style.css">
 <title>サポート — るすばんカメラ</title>
+<!-- アクセス解析（Google アナリティクス 4）。説明は privacy.html の「このウェブサイトのアクセス解析」 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QWNHR9QNVB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-QWNHR9QNVB');
+</script>
 <!-- ai:start（AI・検索エンジン向けの情報: canonical・llms.txt・構造化データ） -->
 <link rel="canonical" href="https://shosuke24.github.io/rusuban-cam/support.html">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
@@ -25,7 +33,7 @@
       "about": {
         "@id": "https://shosuke24.github.io/rusuban-cam/#app"
       },
-      "dateModified": "2026-12-04",
+      "dateModified": "2026-12-05",
       "@type": "FAQPage",
       "mainEntity": [
         {
@@ -43,7 +51,7 @@
           "inLanguage": "ja",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "iOS 16 以降の iPhone・iPad（iPhone 8 / X 以降など）で使えます。カメラにする端末と見る端末は、同じ Apple アカウントでサインインしてください。"
+            "text": "iOS 16 以降の iPhone・iPad（iPhone 8 / X 以降など）で使えます。自分の端末どうしなら同じ Apple アカウント（iCloud）で、Apple アカウントがちがう家族の端末とは、アカウント（メールとパスワード）か QR コードでつなげます。"
           }
         },
         {
@@ -79,7 +87,7 @@
           "inLanguage": "ja",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "あなたの iCloud（非公開のデータベース）に保存され、開発者は見られません。録画は音なし・約 30 秒までで、設定した日数（3〜30 日）が過ぎると自動で消えます。iCloud の空きが少ないと録画を保存できないため、残す日数を短くしてください。"
+            "text": "iCloud のつなぎ方では、あなたの iCloud（非公開のデータベース）に保存されます。アカウントと QR コードのつなぎ方では、カメラの端末の中に保存され、見る側はカメラから直接受け取ります。どちらも開発者のサーバーには置かず、開発者は見られません。録画は音なし・約 30 秒までで、設定した日数（3〜30 日）が過ぎると自動で消えます。iCloud の空きが少ないと録画を保存できないため、残す日数を短くしてください。"
           }
         },
         {
@@ -88,7 +96,16 @@
           "inLanguage": "ja",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "今のバージョンでは、同じ Apple アカウントでサインインした端末どうしで使えます。家族で見られるようにする機能を準備しています。"
+            "text": "はい（バージョン 1.1 から）。つなぎ方で「アカウント」を選んで 2 台とも同じメールアドレスとパスワードでログインするか、「QR コード」を選んでカメラに出る QR コードを見る側で読みます。1 台のカメラを家族の何台もの端末から見られます（ライブを同時に見られるのは 3 台まで）。知らない端末がつながっていたら、カメラ側の「見る端末を追加」の画面で「外す」を押してください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "アカウントを削除するには？",
+          "inLanguage": "ja",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "アプリの「設定」→「つなぎ方」の「アカウント」→「アカウントを削除」から、パスワードを入れて削除できます。削除すると、メールアドレス・パスワードのハッシュ・ログインの記録を消し、そのアカウントでログインしている端末はすべてログアウトします。カメラの端末に残っている録画は消えません。"
           }
         },
         {
@@ -106,14 +123,6 @@
 }
 </script>
 <!-- ai:end -->
-<!-- アクセス解析（Google アナリティクス 4）。説明は privacy.html の「このウェブサイトのアクセス解析」 -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-QWNHR9QNVB"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-QWNHR9QNVB');
-</script>
 </head>
 <body>
 <div class="wrap">
@@ -128,17 +137,23 @@
     <h2>はじめかた</h2>
     <ol class="steps">
       <li>カメラにする端末（使っていない iPhone・iPad）と、見る端末の両方に「るすばんカメラ」を入れます。</li>
-      <li>2 台とも、同じ Apple アカウント（iCloud）でサインインします。</li>
+      <li>アプリを開くと出る「この端末の使い方は？」の画面の「端末どうしのつなぎ方」で、2 台とも同じつなぎ方を選びます（選び方は下のとおりです）。</li>
       <li>カメラにする端末で「カメラにする」を選び、充電器につないで部屋を見わたせる所に置きます。</li>
-      <li>見る端末で「見る側にする」を選ぶと、数十秒でカメラが一覧に出てきます。タップするとライブが始まります。</li>
+      <li>見る端末で「見る側にする」を選びます。iCloud とアカウントのつなぎ方では、数十秒でカメラが一覧に出てきます。QR コードのつなぎ方では、カメラ側の「見る端末を追加」で出る QR コードを、見る側の「カメラを追加」で読みます。カメラをタップするとライブが始まります。</li>
     </ol>
-    <p>1 台だけで試したいときは、最初の画面の「1 台だけで試してみる（体験モード）」から、見本の映像で使い心地を確かめられます。</p>
+    <ul>
+      <li><b>同じ Apple アカウント（iCloud）</b>：自分の端末どうしに。登録はいりません。2 台とも同じ Apple アカウントでサインインしておきます。録画はあなたの iCloud に残ります。</li>
+      <li><b>アカウント（メールとパスワード）</b>：Apple アカウントがちがう家族の端末とも。2 台とも、同じメールアドレスとパスワードでログインします。</li>
+      <li><b>QR コード</b>：登録なしで手軽に。カメラに出る QR コードを、見る側で読むだけです。QR コードは 10 分で切れ、1 回しか使えません。</li>
+    </ul>
+    <p>アカウントと QR コードのつなぎ方では、録画と画像はカメラの端末に残り、見る側はカメラから直接受け取ります（開発者のサーバーには置きません）。そのため、カメラ側のアプリが閉じている間は録画を見られません。つなぎ方は、あとから設定で選び直せます。</p>
+    <p>1 台だけで試したいときは、「この端末の使い方は？」の画面の「1 台だけで試してみる（体験モード）」から、見本の映像で使い心地を確かめられます。</p>
 
     <h2>よくある質問</h2>
     <details><summary>カメラ側はアプリを開いたままにする必要がありますか？</summary>
       <p>はい。iOS のしくみ上、アプリが前に出ていないとカメラを使えません。見守り中はアプリを開いたまま、充電器につないでください。「画面を暗く」で真っ暗にでき、3 分さわらないと自動で暗くなります。アプリが閉じられると、見る側に「カメラが止まりました」と通知します。</p></details>
     <details><summary>どの端末で使えますか？</summary>
-      <p>iOS 16 以降の iPhone・iPad（iPhone 8 / X 以降など）で使えます。カメラにする端末と見る端末は、同じ Apple アカウントでサインインしてください。</p></details>
+      <p>iOS 16 以降の iPhone・iPad（iPhone 8 / X 以降など）で使えます。自分の端末どうしなら同じ Apple アカウント（iCloud）で、Apple アカウントがちがう家族の端末とは、アカウント（メールとパスワード）か QR コードでつなげます。</p></details>
     <details><summary>ライブにつながりません</summary>
       <p>カメラ側のアプリが開いているか、両方の端末がインターネットにつながっているかを確かめてください。ライブはカメラと見る端末を直接つなぐため、会社・学校・公衆 Wi-Fi などでは、ネットワークの設定によってつながらないことがあります。そのときはモバイル通信や別の Wi-Fi でお試しください。</p></details>
     <details><summary>通知が来ません</summary>
@@ -146,9 +161,11 @@
     <details><summary>通知が多すぎます</summary>
       <p>カメラの設定で感度を下げるか、「人が映ったときだけ」を選んでください。カーテン・テレビ・日差しの変化が映らない向きに置くのも効果があります。</p></details>
     <details><summary>録画はどこに保存されますか？</summary>
-      <p>あなたの iCloud（非公開のデータベース）に保存され、開発者は見られません。録画は音なし・約 30 秒までで、設定した日数（3〜30 日）が過ぎると自動で消えます。iCloud の空きが少ないと録画を保存できないため、残す日数を短くしてください。</p></details>
+      <p>iCloud のつなぎ方では、あなたの iCloud（非公開のデータベース）に保存されます。アカウントと QR コードのつなぎ方では、カメラの端末の中に保存され、見る側はカメラから直接受け取ります。どちらも開発者のサーバーには置かず、開発者は見られません。録画は音なし・約 30 秒までで、設定した日数（3〜30 日）が過ぎると自動で消えます。iCloud の空きが少ないと録画を保存できないため、残す日数を短くしてください。</p></details>
     <details><summary>家族の別の Apple アカウントでも見られますか？</summary>
-      <p>今のバージョンでは、同じ Apple アカウントでサインインした端末どうしで使えます。家族で見られるようにする機能を準備しています。</p></details>
+      <p>はい（バージョン 1.1 から）。つなぎ方で「アカウント」を選んで 2 台とも同じメールアドレスとパスワードでログインするか、「QR コード」を選んでカメラに出る QR コードを見る側で読みます。1 台のカメラを家族の何台もの端末から見られます（ライブを同時に見られるのは 3 台まで）。知らない端末がつながっていたら、カメラ側の「見る端末を追加」の画面で「外す」を押してください。</p></details>
+    <details><summary>アカウントを削除するには？</summary>
+      <p>アプリの「設定」→「つなぎ方」の「アカウント」→「アカウントを削除」から、パスワードを入れて削除できます。削除すると、メールアドレス・パスワードのハッシュ・ログインの記録を消し、そのアカウントでログインしている端末はすべてログアウトします。カメラの端末に残っている録画は消えません。</p></details>
     <details><summary>料金はかかりますか？</summary>
       <p>無料です。見る側の端末でカメラのライブを開くときに、広告が出ることがあります（3 分に 1 回まで・カメラ側には出ません）。iCloud のつなぎ方では、録画にあなたの iCloud の空き容量を使います。</p></details>
 
@@ -157,7 +174,7 @@
     <p>不具合やご要望は、上のメールか <a href="https://github.com/Shosuke24/rusuban-cam/issues">GitHub の Issues</a> へお寄せください。お使いの機種・iOS のバージョンと、起きたことを書いていただけると助かります。映像や個人情報は書き込まないでください。</p>
 
     <h2>Support (English)</h2>
-    <p class="en">Install Rusuban Cam on a spare iPhone or iPad and on the device you carry, sign both in to the same Apple Account, choose "Use as camera" on the spare one and "Use as viewer" on yours. The camera app must stay open (keep it charging; the screen can be dimmed). Live view connects your devices directly; some office or public networks may block it. For bug reports or requests, email <a href="mailto:rusuban-cam@kitto.company">rusuban-cam@kitto.company</a> or open an issue at <a href="https://github.com/Shosuke24/rusuban-cam/issues">GitHub Issues</a>. Please do not post video or personal information.</p>
+    <p class="en">Install Rusuban Cam on a spare iPhone or iPad and on the device you carry, and pick the same connection on both: "Same Apple Account (iCloud)" for your own devices (no sign-up), "Account (email and password)" to share with family members who use a different Apple Account (sign in to the same account on both), or "QR code" (no sign-up: tap "Add Viewing Device" on the camera and scan the code with "Add Camera" on the viewer; codes expire in 10 minutes and work once). Then choose "Use as camera" on the spare one and "Use as viewer" on yours. With the Account and QR code connections, clips stay on the camera device and the viewer receives them directly. You can delete your account in Settings → Connection → Account → Delete Account. The camera app must stay open (keep it charging; the screen can be dimmed). Live view connects your devices directly; some office or public networks may block it. For bug reports or requests, email <a href="mailto:rusuban-cam@kitto.company">rusuban-cam@kitto.company</a> or open an issue at <a href="https://github.com/Shosuke24/rusuban-cam/issues">GitHub Issues</a>. Please do not post video or personal information.</p>
   </article>
   <footer>© 2026 るすばんカメラ（Rusuban Cam）</footer>
 </div>
