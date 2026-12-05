@@ -3,7 +3,8 @@
 > るすばんカメラは、使っていない iPhone・iPad を見守り・防犯カメラにするアプリです。留守中の部屋やペットを、いつもの iPhone からライブで見られます。動き・人・ペットを見分けて自動で録画し、通知します。録画は利用者の iCloud かカメラの端末だけに保存され、開発者のサーバーには置きません。つなぎ方は iCloud・アカウント（メールとパスワード）・QR コードから選べます。無料（見る側でライブを開くときに広告あり）。
 
 - 提供: kitto（きっと）のファミリー事業 — https://kitto.company/
-- 対応: iOS 16 以降の iPhone・iPad（iPhone 8 / X 以降など）。カメラにする端末と見る端末は、同じ Apple アカウント（iCloud）でサインインする
+- 対応: iOS 16 以降の iPhone・iPad（iPhone 8 / X 以降など）。自分の端末どうしは同じ Apple アカウント（iCloud）で、Apple アカウントがちがう家族の端末とはアカウント（メールとパスワード）か QR コードでつなぐ
+- 最新版: 1.1.0（2026年12月5日公開）。つなぎ方にアカウントと QR コードを追加し、家族の端末とも使えるようになった。見る側でライブを開くときに広告が出るようになった
 - 料金: 無料。見る側でカメラのライブを開くときに広告（Google AdMob・3 分に 1 回まで・カメラ側には出ない）。iCloud のつなぎ方では録画に利用者の iCloud の空き容量を使う
 - 入手: App Store（https://apps.apple.com/jp/app/id6840881156）
 - 公式サイト: https://shosuke24.github.io/rusuban-cam/
@@ -12,8 +13,8 @@
 ## ページ
 
 - [トップ](https://shosuke24.github.io/rusuban-cam/): アプリの紹介
-- [サポート](https://shosuke24.github.io/rusuban-cam/support.html): はじめかたとよくある質問
-- [プライバシーポリシー](https://shosuke24.github.io/rusuban-cam/privacy.html): iCloud に保存するもの、ライブ映像の通り道、カメラ・マイクの使い方
+- [サポート](https://shosuke24.github.io/rusuban-cam/support.html): はじめかた（3 つのつなぎ方）とよくある質問
+- [プライバシーポリシー](https://shosuke24.github.io/rusuban-cam/privacy.html): iCloud に保存するもの、つなぎ役のサーバー（Convex）に置くもの、ライブ映像の通り道、広告（Google AdMob）、カメラ・マイクの使い方（施行日 2026年12月4日・バージョン 1.1.0）
 
 ## できること
 
@@ -23,18 +24,20 @@
 - 録画は音なし・約 30 秒まで。設定した日数（3〜30 日）が過ぎると自動で消える
 - カメラの最新の画像（数分ごとに更新）・電池の残量・充電中かどうかを、見る端末と共有する
 - 1 台だけで試せる「体験モード」（見本の映像で使い心地を確かめられる）
+- つなぎ方を 3 つから選べる: 同じ Apple アカウント（iCloud・登録なし）／アカウント（メールとパスワード・Apple アカウントがちがう家族の端末とも）／QR コード（登録なし・10 分で切れて 1 回だけ使える）
 
 ## はじめかた
 
 1. カメラにする端末（使っていない iPhone・iPad）と、見る端末の両方に「るすばんカメラ」を入れる
-2. 2 台とも、同じ Apple アカウント（iCloud）でサインインする
+2. 「この端末の使い方は？」の画面の「端末どうしのつなぎ方」で、2 台とも同じつなぎ方を選ぶ。自分の端末どうしなら「同じ Apple アカウント（iCloud）」（2 台とも同じ Apple アカウントでサインインしておく）、家族の端末となら「アカウント」（2 台とも同じメールアドレスとパスワードでログイン）か「QR コード」
 3. カメラにする端末で「カメラにする」を選び、充電器につないで部屋を見わたせる所に置く
-4. 見る端末で「見る側にする」を選ぶと、数十秒でカメラが一覧に出てくる。タップするとライブが始まる
+4. 見る端末で「見る側にする」を選ぶ。iCloud・アカウントでは数十秒でカメラが一覧に出てくる。QR コードでは、カメラ側の「見る端末を追加」で出る QR コードを、見る側の「カメラを追加」で読む。カメラをタップするとライブが始まる
 
 ## しくみとプライバシー
 
 - 映像・録画・画像・記録は開発者のサーバーに置かない。アカウント・QR コードのつなぎ方では、つなぐための情報（メールアドレス・端末の名前など）だけをつなぎ役のサーバー（Convex）に置く。アクセス解析はない。広告は Google AdMob（パーソナライズなし・ATT なし）
-- 録画・画像・カメラの情報は、利用者の iCloud（CloudKit の非公開データベース）に保存され、同じ Apple アカウントの端末どうしでだけ共有される
+- iCloud のつなぎ方: 録画・画像・カメラの情報は、利用者の iCloud（CloudKit の非公開データベース）に保存され、同じ Apple アカウントの端末どうしでだけ共有される
+- アカウント・QR コードのつなぎ方: 録画・画像はカメラの端末の中に保存され、見る端末はカメラから直接（暗号化した WebRTC の通り道で）受け取る。カメラ側のアプリが閉じている間は録画を見られない。アカウントはアプリの設定から削除できる
 - ライブは、カメラと見る端末をインターネット越しに直接つなぎ（WebRTC）、暗号化（DTLS-SRTP）して送る。保存はしない
 - 人・ペットの見分けは、Apple の Vision フレームワークでカメラの端末の中だけで行う。顔の識別（誰かを特定すること）はしない
 - ご自宅など、利用者が管理する場所の見守りのためのアプリ。ほかの人を無断で撮影・録音しない
@@ -42,16 +45,17 @@
 ## よくある質問
 
 - カメラ側はアプリを開いたままにする必要がありますか？ — はい。iOS のしくみ上、アプリが前に出ていないとカメラを使えません。充電器につないで開いたままにします。「画面を暗く」で真っ暗にでき、3 分さわらないと自動で暗くなります。アプリが閉じられると、見る側に「カメラが止まりました」と通知します。
-- どの端末で使えますか？ — iOS 16 以降の iPhone・iPad（iPhone 8 / X 以降など）。カメラにする端末と見る端末は同じ Apple アカウントでサインインします。
+- どの端末で使えますか？ — iOS 16 以降の iPhone・iPad（iPhone 8 / X 以降など）。自分の端末どうしなら同じ Apple アカウント（iCloud）で、Apple アカウントがちがう家族の端末とはアカウント（メールとパスワード）か QR コードでつなげます。
 - ライブにつながりません — カメラ側のアプリが開いているか、両方の端末がインターネットにつながっているかを確かめます。会社・学校・公衆 Wi-Fi などでは、ネットワークの設定によってつながらないことがあるので、モバイル通信や別の Wi-Fi で試します。
 - 通知が来ません — 見る端末の「設定」→「通知」→「るすばんカメラ」で通知をオンにし、カメラの設定で「動きを検知して録画・通知」がオンかを確かめます。
 - 通知が多すぎます — 感度を下げるか「人が映ったときだけ」を選びます。カーテン・テレビ・日差しの変化が映らない向きに置くのも効果があります。
-- 録画はどこに保存されますか？ — 利用者の iCloud（非公開のデータベース）で、開発者は見られません。
-- 家族の別の Apple アカウントでも見られますか？ — 今のバージョンでは、同じ Apple アカウントでサインインした端末どうしで使えます。家族で見られるようにする機能を準備しています。
+- 録画はどこに保存されますか？ — iCloud のつなぎ方では利用者の iCloud（非公開のデータベース）に、アカウント・QR コードのつなぎ方ではカメラの端末の中に保存されます。どちらも開発者のサーバーには置かず、開発者は見られません。
+- 家族の別の Apple アカウントでも見られますか？ — はい（バージョン 1.1 から）。つなぎ方で「アカウント」を選んで同じメールアドレスとパスワードでログインするか、「QR コード」でカメラに出る QR コードを見る側で読みます。ライブを同時に見られるのは 3 台までです。
+- アカウントを削除するには？ — アプリの「設定」→「つなぎ方」の「アカウント」→「アカウントを削除」から、パスワードを入れて削除できます。
 - 料金はかかりますか？ — 無料です。見る側の端末でカメラのライブを開くときに、広告が出ることがあります（3 分に 1 回まで・カメラ側には出ません）。iCloud のつなぎ方では、録画にあなたの iCloud の空き容量を使います。
 - ペットカメラとして使えますか？ — はい。動き・人・ペットを見分けて録画・通知し、ライブで様子を見て声もかけられます。
 - Android で使えますか？ — いまは iPhone・iPad のアプリです。
 
 ## English summary
 
-Rusuban Cam, made by kitto (https://kitto.company/), turns a spare iPhone or iPad (iOS 16 or later) into a home, pet and security camera that you watch live from your other iPhone or iPad. It detects motion, people and pets, records short silent clips (up to about 30 seconds) and sends notifications, and offers push-to-talk, a remote siren, light and night vision. Video and recordings never reach the developer: with the iCloud connection, clips and camera status are stored in your own private iCloud database (CloudKit); with the Account (email and password) or QR code connections, clips stay on the camera device and a relay server (Convex) keeps only what is needed to connect. Live video goes directly between your devices over encrypted WebRTC. Free; the viewing device may show a Google AdMob ad (non-personalized, at most once every 3 minutes) when you open a live view. Available on the App Store: https://apps.apple.com/jp/app/id6840881156 . Contact: rusuban-cam@kitto.company
+Rusuban Cam, made by kitto (https://kitto.company/), turns a spare iPhone or iPad (iOS 16 or later) into a home, pet and security camera that you watch live from your other iPhone or iPad, or from family members' devices. Since version 1.1.0 (December 5, 2026) you can connect devices with the same Apple Account (iCloud, no sign-up), an email-and-password account (for family members with a different Apple Account), or a QR code (no sign-up). It detects motion, people and pets, records short silent clips (up to about 30 seconds) and sends notifications, and offers push-to-talk, a remote siren, light and night vision. Video and recordings never reach the developer: with the iCloud connection, clips and camera status are stored in your own private iCloud database (CloudKit); with the Account (email and password) or QR code connections, clips stay on the camera device and a relay server (Convex) keeps only what is needed to connect. Live video goes directly between your devices over encrypted WebRTC. Free; the viewing device may show a Google AdMob ad (non-personalized, at most once every 3 minutes) when you open a live view. Available on the App Store: https://apps.apple.com/jp/app/id6840881156 . Contact: rusuban-cam@kitto.company

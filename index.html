@@ -6,7 +6,15 @@
 <link rel="icon" href="favicon.png">
 <link rel="stylesheet" href="style.css">
 <title>るすばんカメラ — 古い iPhone が見守り・防犯カメラに</title>
-<meta name="description" content="使っていない iPhone・iPad を、見守り・防犯カメラに。ライブ映像、動きと人の検知、自動録画と通知、サイレン、暗視。映像は開発者に届きません。無料。">
+<meta name="description" content="使っていない iPhone・iPad を、見守り・防犯カメラに。ライブ映像、動きと人の検知、自動録画と通知、サイレン、暗視。家族の端末とも、アカウントや QR コードでつなげます。映像は開発者に届きません。無料。">
+<!-- アクセス解析（Google アナリティクス 4）。説明は privacy.html の「このウェブサイトのアクセス解析」 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QWNHR9QNVB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-QWNHR9QNVB');
+</script>
 <!-- ai:start（AI・検索エンジン向けの情報: canonical・llms.txt・構造化データ） -->
 <link rel="canonical" href="https://shosuke24.github.io/rusuban-cam/">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
@@ -41,6 +49,7 @@
         "サイレン・ライト・暗視",
         "録画は利用者の iCloud（CloudKit の非公開データベース）かカメラの端末だけに保存",
         "ライブは端末どうしを直接つなぐ（WebRTC・DTLS-SRTP）",
+        "つなぎ方を選べる: 同じ Apple アカウント（iCloud）・アカウント（メールとパスワード）・QR コード。Apple アカウントがちがう家族の端末とも使える",
         "1 台で試せる体験モード"
       ],
       "inLanguage": "ja",
@@ -84,8 +93,8 @@
       "about": {
         "@id": "https://shosuke24.github.io/rusuban-cam/#app"
       },
-      "dateModified": "2026-12-04",
-      "description": "使っていない iPhone・iPad を、見守り・防犯カメラに。ライブ映像、動きと人の検知、自動録画と通知、サイレン、暗視。映像は開発者に届きません。無料。",
+      "dateModified": "2026-12-05",
+      "description": "使っていない iPhone・iPad を、見守り・防犯カメラに。ライブ映像、動きと人の検知、自動録画と通知、サイレン、暗視。家族の端末とも、アカウントや QR コードでつなげます。映像は開発者に届きません。無料。",
       "@type": "WebPage",
       "mainEntity": {
         "@id": "https://shosuke24.github.io/rusuban-cam/#app"
@@ -107,14 +116,6 @@
 }
 </script>
 <!-- ai:end -->
-<!-- アクセス解析（Google アナリティクス 4）。説明は privacy.html の「このウェブサイトのアクセス解析」 -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-QWNHR9QNVB"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-QWNHR9QNVB');
-</script>
 </head>
 <body>
 <div class="wrap">
@@ -127,6 +128,7 @@
     <h1>るすばんカメラ</h1>
     <p class="lead">使っていない iPhone・iPad が、見守り・防犯カメラに。<br>留守中の部屋もペットも、いつもの iPhone からライブで。</p>
     <p class="note"><a href="https://apps.apple.com/jp/app/id6840881156">App Store で入手（無料）</a></p>
+    <p class="note">バージョン 1.1：Apple アカウントがちがう家族の端末とも、アカウントか QR コードでつなげるようになりました。</p>
   </section>
   <div class="shots">
     <img src="img/shot-1.png" alt="カメラの一覧">
